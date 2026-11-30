@@ -15,6 +15,9 @@
 5. If Google Play Protect shows a warning about an app that is not in the Play Store, choose **More details > Install anyway** (or **Scan app** first if you prefer).
 6. Tap **Open** and follow the on-screen steps.
 
+### If Google blocks the install
+In some countries Google Play Protect blocks apps that use an Accessibility service when they are downloaded from a browser. If you see **"This app can request access to sensitive data"** the app cannot be installed this way, and this is a Google rule, not a fault with your phone. Please do not switch Play Protect off. Ask the person who gave you this code for an invitation to the Google Play test version instead.
+
 ### Optional: check the file is genuine
 The releases page also has **Behind-Android.apk.sha256**. It contains the file's SHA-256 fingerprint. On a computer, `certutil -hashfile Behind-Android.apk SHA256` (Windows) or `sha256sum Behind-Android.apk` (Linux, Mac) should print the same value.
 
